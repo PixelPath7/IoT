@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/tvTitulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Panel Estacionamiento"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp" />
+
+    <EditText
+        android:id="@+id/etIpArduino"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="IP Arduino (ej: 192.168.0.1)"
+        android:inputType="text" />
+
+    <Button
+        android:id="@+id/vincular"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Sync Garage"
+        android:layout_marginTop="24dp" />
+
+    <TextView
+        android:id="@+id/tvLuz"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Luz: ---"
+        android:textSize="18sp"
+        android:layout_marginTop="24dp" />
+
+    <TextView
+        android:id="@+id/tvPuerta"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Puerta: ---"
+        android:textSize="18sp"
+        android:layout_marginTop="8dp" />
+
+    <Button
+        android:id="@+id/btnAbrir"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Abrir Garage"
+        android:layout_marginTop="24dp" />
+
+    <Button
+        android:id="@+id/btnCerrar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Cerrar Garage"
+        android:layout_marginTop="8dp" />
+
+    <Button
+        android:id="@+id/btnApagarLuz"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Apagar Luz"
+        android:layout_marginTop="8dp" />
+
+    <WebView
+        android:id="@+id/request_view"
+        android:layout_width="0px"
+        android:layout_height="0px" />
+
+</LinearLayout>
